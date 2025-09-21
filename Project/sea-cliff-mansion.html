@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sea Cliff Mansion — photos, video, address, booking and owner contact.">
+    <title>Trip2Trip | Sea Cliff Mansion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">
+                <span class="logo">T2T</span>
+                <div class="brand-text">
+                    <strong>Trip2Trip</strong>
+                    <small>by Exlusive Escapades</small>
+                </div>
+            </a>
+            <nav class="menu">
+                <a href="index.html#explore">Explore</a>
+                <a href="index.html#collections">Themes</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+                <button id="themeToggle" class="btn" type="button" aria-label="Toggle theme">🌗</button>
+                <a href="login.html" class="btn btn-primary">Account</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" id="villaRoot" style="padding:20px 0 40px"></main>
+
+    <dialog id="bookingDialog" class="booking-dialog">
+        <form method="dialog" id="bookingForm" class="booking-card" novalidate>
+            <button class="dialog-close" value="close" aria-label="Close">×</button>
+            <div class="booking-media" id="bookingMedia" aria-hidden="true"></div>
+            <div class="booking-body">
+                <h3 id="bookingTitle">Reserve Your Stay</h3>
+                <p class="muted" id="bookingSubtitle"></p>
+                <div class="booking-grid">
+                    <label>
+                        <span>Check-in</span>
+                        <input type="date" id="checkIn" required>
+                    </label>
+                    <label>
+                        <span>Check-out</span>
+                        <input type="date" id="checkOut" required>
+                    </label>
+                    <label>
+                        <span>Guests</span>
+                        <input type="number" id="guestCount" min="1" max="16" value="2" required>
+                    </label>
+                    <label>
+                        <span>Name</span>
+                        <input type="text" id="guestName" placeholder="Full name" required>
+                    </label>
+                    <label>
+                        <span>Contact</span>
+                        <input type="tel" id="guestPhone" placeholder="Phone / WhatsApp" required>
+                    </label>
+                </div>
+                <button class="btn btn-primary btn-full" id="confirmBooking" type="submit">Confirm Booking Request</button>
+                <p class="form-note" id="bookingStatus" role="status" aria-live="polite"></p>
+            </div>
+        </form>
+    </dialog>
+
+    <script>window.PAGE_ID='v3';</script>
+    <script src="data.js"></script>
+    <script src="script.js" defer></script>
+    <script src="villa.js" defer></script>
+</body>
+</html>
+
+
